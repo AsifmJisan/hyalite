@@ -1,0 +1,1 @@
+//! Golden-file compatibility tests.

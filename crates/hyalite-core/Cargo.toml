@@ -1,0 +1,14 @@
+[package]
+name = "hyalite-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+getrandom.workspace = true
+blake3.workspace = true
+
+hyalite-format = { path = "../hyalite-format" }
+hyalite-codec = { path = "../hyalite-codec" }
+hyalite-crypto = { path = "../hyalite-crypto" }

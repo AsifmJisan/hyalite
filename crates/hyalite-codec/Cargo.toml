@@ -1,0 +1,12 @@
+[package]
+name = "hyalite-codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+zstd.workspace = true
+blake3.workspace = true
+image.workspace = true
+hyalite-format = { path = "../hyalite-format" }

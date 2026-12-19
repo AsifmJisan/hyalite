@@ -1,0 +1,12 @@
+[package]
+name = "hyalite-viewer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+eframe = "0.32.3"
+hyalite-core = { version = "0.1.0", path = "../../crates/hyalite-core" }
+image = { workspace = true, features = ["ico"] }
+rfd = "0.17.2"

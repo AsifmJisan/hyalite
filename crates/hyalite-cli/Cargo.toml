@@ -1,0 +1,18 @@
+[package]
+name = "hyalite"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "hyalite"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+zstd.workspace = true
+image.workspace = true
+rpassword.workspace = true
+hyalite-core = { path = "../hyalite-core" }
+hyalite-codec = { path = "../hyalite-codec" }
+hyalite-format = { path = "../hyalite-format" }
