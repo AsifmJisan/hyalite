@@ -11,14 +11,12 @@ Hyalite bundles the Windows implementation of Real-ESRGAN ncnn Vulkan.
 - License: MIT
 - Original implementation: https://github.com/nihui/realsr-ncnn-vulkan
 - Original implementation author: nihui
-- Bundled release: v0.2.0
+- Distributed binary source: Real-ESRGAN v0.2.5.0
 - Release archive: realesrgan-ncnn-vulkan-20220424-windows.zip
-- Binary SHA-256: 07E49F7CBB4EDE01AE4DD4C399D3A7E5846E3D2085C3128EFF881E55CB7B1A0C
-- Upstream source commit: 37026fE01AE4DD4C399D3A7E5846E3D2085C3128EFF881E55CB7B1A0C
+- Binary SHA-256:
+  07E49F7CBB4EDE01AE4DD4C399D3A7E5846E3D2085C3128EFF881E55CB7B1A0C
 
-See `LICENSES/Real-ESRGAN-ncnn-vulkan-MIT.txt` for the complete license.
-
-Real-ESRGAN ncnn Vulkan is an ncnn implementation of Real-ESRGAN and builds upon the work of nihui.
+See `LICENSES/Real-ESRGAN-ncnn-vulkan-MIT.txt` for the complete license. 
 
 ### On-demand model files
 
@@ -31,9 +29,9 @@ Hyalite's application package or source repository.
 | `realesrgan-x4plus.bin` | `713EE713B0353AFAA27976F0563A64A5043BD70B9BD8936C2E26E25EBCDBCDDF` |
 | `realesrgan-x4plus.param` | `35330ECECCEA33B6C397A72548E788D5D53BECEE4734C50B7FADA36E89F10A86` |
 
-## Real-ESRGAN
+## Real-ESRGAN model
 
-The bundled `realesrgan-x4plus` model weights originate from the official Real-ESRGAN release. No separate model-specific license was identified during this audit. The precise scope of the upstream BSD-3-Clause license over the model weights has not been independently confirmed.
+The on-demand `realesrgan-x4plus` model weights originate from the official Real-ESRGAN release.
 
 - Project: https://github.com/xinntao/Real-ESRGAN
 - Authors: Xintao Wang, Liangbin Xie, Chao Dong, Ying Shan

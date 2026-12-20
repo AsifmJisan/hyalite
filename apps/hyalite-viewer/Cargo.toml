@@ -7,7 +7,7 @@ rust-version.workspace = true
 
 [dependencies]
 eframe = "0.32.3"
-hyalite-core = { version = "0.1.0", path = "../../crates/hyalite-core" }
+hyalite-core = { version = "0.2.0", path = "../../crates/hyalite-core" }
 image = { workspace = true, features = ["ico"] }
 rfd = "0.17.2"
 dirs = "6"

@@ -19,3 +19,7 @@ desktop.ini
 
 # Local runtime test image
 /system-runtime-test.png
+
+# Local release backups and generated packages
+/apps/hyalite-viewer/ai.local-backup/
+/dist/
