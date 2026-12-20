@@ -29,3 +29,13 @@ sha2 = "0.10"
 clap = { version = "4", features = ["derive"] }
 rpassword = "7"
 getrandom = "0.3"
+reqwest = {
+    version = "0.12",
+    default-features = false,
+    features = ["blocking", "rustls-tls"]
+}
+zip = {
+    version = "2",
+    default-features = false,
+    features = ["deflate"]
+}
