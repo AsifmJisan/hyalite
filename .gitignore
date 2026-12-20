@@ -13,3 +13,9 @@ desktop.ini
 # Temporary and backup files
 *.bak
 *.tmp
+
+# Downloaded AI model weights
+/apps/hyalite-viewer/ai/realesrgan/models/
+
+# Local runtime test image
+/system-runtime-test.png

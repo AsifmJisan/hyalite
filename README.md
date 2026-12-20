@@ -8,7 +8,7 @@ Hyalite is an experimental image format designed to go beyond storing a single c
 
 The project is currently focused on its binary format, lossless pixel storage, chunk-based architecture, and predictive compression.
 
-> **Status: Experimental â€” under active development.**
+> **Status: Experimental — under active development.**
 >
 > The format and its compression strategies are not yet finalized. Compatibility and performance guarantees should not be expected.
 
@@ -34,6 +34,7 @@ The project is written in Rust and organized as a Cargo workspace.
 | `hyalite-core` | Container reading and writing |
 | `hyalite-crypto` | Cryptographic implementation groundwork |
 | `hyalite-cli` | Command-line interface |
+| `hyalite-viewer` | Desktop image viewer with viewport-based AI upscaling |
 
 ### Implemented
 
@@ -48,6 +49,10 @@ The project is written in Rust and organized as a Cargo workspace.
 - Adaptive per-row filtering.
 - Experimental hybrid per-chunk filter selection.
 - RGB8 optimization for fully opaque images.
+- Desktop image viewer with zooming, panning, and fit-to-window support.
+- Viewport-based AI image enhancement using Real-ESRGAN.
+- Tile-based enhancement with background processing and progress reporting.
+- Bundled Windows Real-ESRGAN runtime and model.
 
 ### Under Investigation
 
@@ -57,6 +62,26 @@ The project is written in Rust and organized as a Cargo workspace.
 - Compression performance across diverse image categories.
 - Optional encryption and key management.
 - Multi-image workflows and advanced container features.
+
+## Desktop Viewer
+
+Hyalite includes a native desktop image viewer built with Rust and egui.
+
+### Features
+
+- Image loading and viewing.
+- Zooming, panning, and fit-to-window display.
+- Viewport-based AI image enhancement.
+- Tile-based 4× upscaling using Real-ESRGAN.
+- Background processing with progress reporting.
+- Bundled Windows AI upscaling runtime.
+
+AI enhancement is an optional viewer feature. It does not alter Hyalite's underlying image container format.
+
+### Running the Viewer
+
+```bash
+cargo run --release -p hyalite-viewer
 
 ## Compression Research
 
@@ -159,6 +184,32 @@ Hyalite is being developed with a container-first approach.
 Compression is important, but it is only one part of the format. The underlying architecture is intended to make image data accessible, extensible, and independently manageable.
 
 The priority is correctness and a well-defined format before optimization and ecosystem expansion.
+
+### Powered by Real-ESRGAN
+
+Hyalite's AI upscaling functionality uses
+[Real-ESRGAN-ncnn-vulkan](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan),
+developed by Xintao Wang.
+
+This project provides an ncnn-based Vulkan implementation of
+[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN),
+building substantially upon
+[realsr-ncnn-vulkan](https://github.com/nihui/realsr-ncnn-vulkan)
+by nihui.
+
+Hyalite currently bundles the Windows portable runtime from
+[Real-ESRGAN v0.2.5.0](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0).
+
+Hyalite's own contribution includes the Rust integration,
+viewport-based tile processing, background execution,
+progress reporting, and desktop viewer interface.
+
+**Hyalite is an independent project and is not affiliated with
+or endorsed by the Real-ESRGAN developers.**
+
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+and the `LICENSES/` directory for third-party acknowledgements
+and applicable license texts.
 
 ## License
 
